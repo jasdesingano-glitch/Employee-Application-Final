@@ -1,0 +1,10 @@
+C:\Users\jenae\source\repos\Employee Application\Employee Application\bin\Debug\Employee Application.exe.config
+C:\Users\jenae\source\repos\Employee Application\Employee Application\bin\Debug\Employee Application.exe
+C:\Users\jenae\source\repos\Employee Application\Employee Application\bin\Debug\Employee Application.pdb
+C:\Users\jenae\source\repos\Employee Application\Employee Application\obj\Debug\Employee Application.csproj.AssemblyReference.cache
+C:\Users\jenae\source\repos\Employee Application\Employee Application\obj\Debug\Employee_Application.frmComputeSalary.resources
+C:\Users\jenae\source\repos\Employee Application\Employee Application\obj\Debug\Employee_Application.Properties.Resources.resources
+C:\Users\jenae\source\repos\Employee Application\Employee Application\obj\Debug\Employee Application.csproj.GenerateResource.cache
+C:\Users\jenae\source\repos\Employee Application\Employee Application\obj\Debug\Employee Application.csproj.CoreCompileInputs.cache
+C:\Users\jenae\source\repos\Employee Application\Employee Application\obj\Debug\Employee Application.exe
+C:\Users\jenae\source\repos\Employee Application\Employee Application\obj\Debug\Employee Application.pdb
